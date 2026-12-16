@@ -1,22 +1,22 @@
 {
   "lvce": {
-    "version": "v0.127.24",
-    "asset": "lvce-v0.127.24_amd64.deb",
-    "url": "https://github.com/lvce-editor/lvce-editor/releases/download/v0.127.24/lvce-v0.127.24_amd64.deb",
-    "sha256": "8680696980f749813963ccfc35329818c940208dd8e548e643d24b10f914208e",
+    "version": "v0.129.21",
+    "asset": "lvce-v0.129.21_amd64.deb",
+    "url": "https://github.com/lvce-editor/lvce-editor/releases/download/v0.129.21/lvce-v0.129.21_amd64.deb",
+    "sha256": "e78974c3b9d7d4a310a871d99f1e3b45459b64c699dde616ea753f5ba61e47a9",
     "binary": "usr/lib/lvce/lvce",
     "typescriptExtension": {
-      "version": "v5.25.3",
-      "asset": "language-features-typescript-v5.25.3.tar.br",
-      "url": "https://github.com/lvce-editor/language-features-typescript/releases/download/v5.25.3/language-features-typescript-v5.25.3.tar.br",
-      "sha256": "10024d377313f2b811ab1242f387e57ea46ff3dc0a69dbeba4ac1f842557b097"
+      "version": "v5.44.1",
+      "asset": "language-features-typescript-v5.44.1.tar.br",
+      "url": "https://github.com/lvce-editor/language-features-typescript/releases/download/v5.44.1/language-features-typescript-v5.44.1.tar.br",
+      "sha256": "f6d7678714eee23794a6180be1f7273554920ff0c2921e718b5c1e75a5077a8a"
     }
   },
   "vscode": {
-    "version": "1.141.0",
-    "asset": "vscode-1.141.0.tar.gz",
-    "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/2a59476c9bfcb90b3ddc372c36762471b7dfad1c/code-stable-x64-1791276637.tar.gz",
-    "sha256": "d77d588f0454cbaaa71e723497de4160d15b95fba4988abe177b1432e6bd570a",
+    "version": "1.151.0",
+    "asset": "vscode-1.151.0.tar.gz",
+    "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/code-stable-x64-1797317908.tar.gz",
+    "sha256": "ce460d23c1e556c9f14030c19fbd056ca0224f1028c05b8833fcd9933472eac2",
     "binary": "VSCode-linux-x64/code"
   },
   "atom": {
@@ -39,17 +39,17 @@
     }
   },
   "theia": {
-    "version": "1.76.0",
-    "asset": "theia-1.76.0.deb",
-    "url": "https://download.eclipse.org/theia/ide/1.76.0/linux/TheiaIDE.deb",
-    "sha256": "92e46d9396ac96b6d9db11249440b2edd1084e8c5511272f4abf3fb6a9c570b5",
+    "version": "1.77.0",
+    "asset": "theia-1.77.0.deb",
+    "url": "https://download.eclipse.org/theia/ide/1.77.0/linux/TheiaIDE.deb",
+    "sha256": "62f23c9e5befb9b6ce8b804e96d87736c053e20703848f48039b1a2192137fbc",
     "binary": "opt/TheiaIDE/theia-ide-electron-app.bin"
   },
   "zed": {
-    "version": "1.23.2",
-    "asset": "zed-linux-x86_64-1.23.2.tar.gz",
-    "url": "https://github.com/zed-industries/zed/releases/download/v1.23.2/zed-linux-x86_64.tar.gz",
-    "sha256": "cabddd5af2b26a19633ea39f5dde070e2aad204bb815bfa74cb65073ffd5ff39",
+    "version": "1.32.0",
+    "asset": "zed-linux-x86_64-1.32.0.tar.gz",
+    "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/zed-linux-x86_64.tar.gz",
+    "sha256": "ce164b3f1f92cc947379c6c1dad359d0d7ac05fe1439a5ef387f4ddbc2a8221c",
     "binary": "zed.app/libexec/zed-editor",
     "htmlExtension": {
       "version": "0.3.2",
