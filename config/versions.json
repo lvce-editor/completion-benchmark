@@ -1,9 +1,9 @@
 {
   "lvce": {
-    "version": "v0.129.21",
-    "asset": "lvce-v0.129.21_amd64.deb",
-    "url": "https://github.com/lvce-editor/lvce-editor/releases/download/v0.129.21/lvce-v0.129.21_amd64.deb",
-    "sha256": "e78974c3b9d7d4a310a871d99f1e3b45459b64c699dde616ea753f5ba61e47a9",
+    "version": "v0.130.8",
+    "asset": "lvce-v0.130.8_amd64.deb",
+    "url": "https://github.com/lvce-editor/lvce-editor/releases/download/v0.130.8/lvce-v0.130.8_amd64.deb",
+    "sha256": "efa41273331797a85350ab5d35c2567c1ad2561c7a4b64aa71d9209590b227d9",
     "binary": "usr/lib/lvce/lvce",
     "typescriptExtension": {
       "version": "v5.44.1",
